@@ -4,41 +4,25 @@
   <img alt="Alex Chernysh. alexchernysh.com." src="https://raw.githubusercontent.com/chernistry/chernistry/main/assets/brand/profile-header-light.svg">
 </picture>
 
-## Alex Chernysh
-
-A human building human things with non-human help · Applied Systems · LEGO fan
-
-I build tools to make life a little quieter and a little more predictable.
-
+Applied AI systems engineer in Haifa.  
+I build tools that make life a little quieter and a little more predictable.  
 Agents draft; I answer for what goes out under my name.
 
-### Work
+**[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** · maintainer  
+Open-source governance layer for AI agents: declarative rules, deterministic scheduling, a replayable run record. Run receipts verify at [mcp.bernstein.run](https://mcp.bernstein.run). Apache-2.0 · [addons](https://github.com/sipyourdrink-ltd/bernstein-addons)
 
-| Project | Role | What it is |
-| :--- | :--- | :--- |
-| [Bernstein](https://github.com/sipyourdrink-ltd/bernstein) | Maintainer | Open-source governance layer for AI agents: declarative rules, deterministic scheduling, a replayable run record. [mcp.bernstein.run](https://mcp.bernstein.run) verifies run receipts. Apache-2.0 |
-| [TRACE](https://github.com/agentrust-io/trace-spec) | Contributor | Open attestation spec for agentic systems: reproducibility claim (§3.1.4), schema, test vectors. 10 merged pull requests, including a TypeScript verifier |
-| [CoSAI WS4](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems) | Contributor, one open pull request | OASIS workstream on secure design patterns for agentic systems |
+**[TRACE](https://github.com/agentrust-io/trace-spec)** · contributor  
+Open attestation spec for agentic systems. I wrote the reproducibility claim (§3.1.4); 10 merged pull requests, including a TypeScript verifier.
 
-**<sub>
-<b>Around Bernstein:</b>
-<a href="https://github.com/sipyourdrink-ltd/bernstein-addons">addons</a> plugins for artifact acceptance, task-attempt evidence and domain checks ·
-<a href="https://github.com/sipyourdrink-ltd/bernstein-landing">landing</a> the project website
-</sub>**
+**[regularcv](https://regularcv.com)** · author  
+A free CV builder: 69 layouts, runs in your browser, exports one offline HTML file.
 
-**<sub>
-<b>Smaller tools:</b>
-<a href="https://github.com/sipyourdrink-ltd/segue">segue</a> handoff card for Claude Code compaction ·
-<a href="https://github.com/chernistry/brand-impersonation-detector">brand-impersonation-detector</a> brand impersonation detection with offline-verifiable evidence ·
-<a href="https://github.com/chernistry/tigra">tigra</a> your LinkedIn export as a local network map ·
-<a href="https://github.com/chernistry/trilingual-retrieval-bench">trilingual-retrieval-bench</a> Russian, English and Hebrew retrieval corpus ·
-<a href="https://github.com/chernistry/ai-projects-archive">earlier projects</a> (archived)
-</sub>**
+**[Andantino](https://getandantino.com)** · in progress, Mac  
+Ask a question, get the line from your own document. Searches PDFs, scans and notes in Russian, English and Hebrew; answers with the quote, file name and line number, or says the answer is not there. Everything runs on your Mac.
 
-**<sub>
-<b>Archived:</b>
-<a href="https://github.com/chernistry/RightLayout">RightLayout</a> AI keyboard layout fixer for macOS ·
-<a href="https://github.com/SergeyZh/RightLayout">active fork</a>
-</sub>**
+**Also** — [CoSAI WS4](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems), secure design patterns for agentic systems (one open pull request).  
+**Small tools** — [segue](https://github.com/sipyourdrink-ltd/segue) · [tigra](https://github.com/chernistry/tigra) · [brand-impersonation-detector](https://github.com/chernistry/brand-impersonation-detector) · [trilingual-retrieval-bench](https://github.com/chernistry/trilingual-retrieval-bench) · [GlyphShift](https://glyphshift.app)
 
-[bernstein.run](https://bernstein.run) · [Writing](https://alexchernysh.com) · [LinkedIn](https://www.linkedin.com/in/alex-chernysh/)
+---
+
+Open to applied AI and platform roles · [CV](https://alexchernysh.com/cv.pdf) · [alexchernysh.com](https://alexchernysh.com) · [LinkedIn](https://www.linkedin.com/in/alex-chernysh/) · studio [Sip Your Drink](https://sipyourdrink.ltd)
