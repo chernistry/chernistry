@@ -18,7 +18,7 @@ Open attestation spec for agentic systems. I wrote the reproducibility claim (§
 A free CV builder: 74 layouts, runs in your browser, exports one offline HTML file.
 
 **[Patefona](https://patefona.com)** · author  
-A 24/7 non-commercial radio and 1948-style TV built from public-domain shellac records and early films, on a deterministic broadcast clock. MCP server at `patefona.com/mcp`.
+A 24/7 non-commercial radio and 1948-style TV built from public-domain and openly licensed recordings and early films, on a deterministic broadcast clock. MCP server at `patefona.com/mcp`.
 
 **[Andantino](https://getandantino.com)** · in progress, Mac  
 Ask a question, get the line from your own document. Searches PDFs, scans and notes in Russian, English and Hebrew; answers with the quote, file name and line number, or says the answer is not there. Everything runs on your Mac.
