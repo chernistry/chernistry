@@ -8,33 +8,42 @@ Applied AI systems engineer in Haifa.
 I build tools that make life a little quieter and a little more predictable.  
 Agents draft; I answer for what goes out under my name.
 
-**[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** · maintainer  
-Open-source governance layer for AI agents: declarative rules, deterministic scheduling, a replayable run record. Run receipts verify at [mcp.bernstein.run](https://mcp.bernstein.run). Apache-2.0 · [addons](https://github.com/sipyourdrink-ltd/bernstein-addons) · [demo](https://demo.bernstein.run/ui/)
+Open to applied AI and platform roles · [CV](https://alexchernysh.com/cv.pdf) · [alexchernysh.com](https://alexchernysh.com) · [LinkedIn](https://www.linkedin.com/in/alex-chernysh/)
 
-**[Yople](https://yople.org/)** · author<br>
-An open library of workflows for people and AI agents. Follow a [food donation from orchard to pantry](https://yople.org/graphs/harvest-network) to see who checks each handoff. [Source](https://github.com/sipyourdrink-ltd/yople)
+## Selected work
 
-**[Hireex](https://hireex.ai/)** · author  
-A free, local workspace for finding jobs and tracking applications. [Code](https://github.com/sipyourdrink-ltd/hireex) · [demo](https://demo.hireex.ai/)
+**[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** · maintainer
 
-**[Coactivity](https://github.com/chernistry/coactivity)** · author  
-A Python library for measuring whether activity time series move together. It flags statistical signals for review, not proof of coordination. [v0.1.0](https://github.com/chernistry/coactivity/releases/tag/v0.1.0)
+Open-source governance for AI agents: define rules, schedule work deterministically, and verify what happened from run receipts. [Live demo](https://demo.bernstein.run/ui/) · [Receipt verifier](https://mcp.bernstein.run) · [Add-ons](https://github.com/sipyourdrink-ltd/bernstein-addons)
 
-**[TRACE](https://github.com/agentrust-io/trace-spec)** · contributor  
-Open attestation spec for agentic systems. I wrote the reproducibility claim (§3.1.4); 10 merged pull requests, including a TypeScript verifier.
+**[Hireex](https://hireex.ai/)** · author
 
-**[regularcv](https://regularcv.com)** · author  
-A free CV builder: 74 layouts, runs in your browser, exports one offline HTML file.
+A free, local workspace for finding jobs and tracking applications. [Code](https://github.com/sipyourdrink-ltd/hireex) · [Demo](https://demo.hireex.ai/)
 
-**[Patefona](https://patefona.com)** · author  
-A 24/7 non-commercial radio and 1948-style TV built from public-domain and openly licensed recordings and early films, on a deterministic broadcast clock. MCP server at `patefona.com/mcp`.
+**[Yople](https://yople.org/)** · author
 
-**[Andantino](https://getandantino.com)** · in progress, Mac  
-Ask a question, get the line from your own document. Searches PDFs, scans and notes in Russian, English and Hebrew; answers with the quote, file name and line number, or says the answer is not there. Everything runs on your Mac.
+An open library of workflows for people and AI agents. Follow a [food donation from orchard to pantry](https://yople.org/graphs/harvest-network) to see who checks each handoff. [Code](https://github.com/sipyourdrink-ltd/yople)
 
-**Also** — [CoSAI WS4](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems), secure design patterns for agentic systems (one open pull request).  
+**[TRACE](https://github.com/agentrust-io/trace-spec) and [CoSAI WS4](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems)** · contributor
+
+I wrote TRACE’s reproducibility claim (§3.1.4) and contributed to the TypeScript verifier. I also contribute to work on secure design patterns for agentic systems in CoSAI WS4.
+
+**[Andantino](https://getandantino.com)** · macOS Preview
+
+Search documents on your Mac, find a quote, and open the source. [Code](https://github.com/sipyourdrink-ltd/andantino-community) · [OCR preview release](https://github.com/sipyourdrink-ltd/andantino-community/releases/tag/v0.2.0-preview.6)
+
+**[Patefona](https://patefona.com)** · author
+
+A 24/7, non-commercial literary radio and 1948-style TV station. Built from public-domain and openly licensed recordings and films, on a deterministic broadcast clock. [Code](https://github.com/sipyourdrink-ltd/patefona)
+
+## Other work
+
+- **[Coactivity](https://github.com/chernistry/coactivity)**: Python statistics for activity time series. Finds signals to review, not proof of coordination.
+- **[regularcv](https://regularcv.com)**: Browser-based CV builder with 104 layouts and self-contained HTML export. [Code](https://github.com/sipyourdrink-ltd/regularcv)
+- **[Shafi](https://github.com/chernistry/shafi)**: Archived legal-document retrieval case study with evidence-backed answers and retrieval experiments.
+
 **Small tools** — [segue](https://github.com/sipyourdrink-ltd/segue) · [tigra](https://github.com/chernistry/tigra) · [brand-impersonation-detector](https://github.com/chernistry/brand-impersonation-detector) · [trilingual-retrieval-bench](https://github.com/chernistry/trilingual-retrieval-bench) · [GlyphShift](https://glyphshift.app)
 
 ---
 
-Open to applied AI and platform roles · [CV](https://alexchernysh.com/cv.pdf) · [alexchernysh.com](https://alexchernysh.com) · [LinkedIn](https://www.linkedin.com/in/alex-chernysh/) · studio [Sip Your Drink](https://sipyourdrink.ltd)
+Studio: [Sip Your Drink](https://sipyourdrink.ltd)
