@@ -11,6 +11,9 @@ Agents draft; I answer for what goes out under my name.
 **[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** · maintainer  
 Open-source governance layer for AI agents: declarative rules, deterministic scheduling, a replayable run record. Run receipts verify at [mcp.bernstein.run](https://mcp.bernstein.run). Apache-2.0 · [addons](https://github.com/sipyourdrink-ltd/bernstein-addons)
 
+**[Yople](https://yople.org/)** · author<br>
+An open library of workflows for people and AI agents. Follow a [food donation from orchard to pantry](https://yople.org/graphs/harvest-network) to see who checks each handoff. [Source](https://github.com/sipyourdrink-ltd/yople)
+
 **[TRACE](https://github.com/agentrust-io/trace-spec)** · contributor  
 Open attestation spec for agentic systems. I wrote the reproducibility claim (§3.1.4); 10 merged pull requests, including a TypeScript verifier.
 
