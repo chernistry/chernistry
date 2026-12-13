@@ -9,10 +9,16 @@ I build tools that make life a little quieter and a little more predictable.
 Agents draft; I answer for what goes out under my name.
 
 **[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** · maintainer  
-Open-source governance layer for AI agents: declarative rules, deterministic scheduling, a replayable run record. Run receipts verify at [mcp.bernstein.run](https://mcp.bernstein.run). Apache-2.0 · [addons](https://github.com/sipyourdrink-ltd/bernstein-addons)
+Open-source governance layer for AI agents: declarative rules, deterministic scheduling, a replayable run record. Run receipts verify at [mcp.bernstein.run](https://mcp.bernstein.run). Apache-2.0 · [addons](https://github.com/sipyourdrink-ltd/bernstein-addons) · [demo](https://demo.bernstein.run/ui/)
 
 **[Yople](https://yople.org/)** · author<br>
 An open library of workflows for people and AI agents. Follow a [food donation from orchard to pantry](https://yople.org/graphs/harvest-network) to see who checks each handoff. [Source](https://github.com/sipyourdrink-ltd/yople)
+
+**[Hireex](https://hireex.ai/)** · author  
+A free, local workspace for finding jobs and tracking applications. [Code](https://github.com/sipyourdrink-ltd/hireex) · [demo](https://demo.hireex.ai/)
+
+**[Coactivity](https://github.com/chernistry/coactivity)** · author  
+A Python library for measuring whether activity time series move together. It flags statistical signals for review, not proof of coordination. [v0.1.0](https://github.com/chernistry/coactivity/releases/tag/v0.1.0)
 
 **[TRACE](https://github.com/agentrust-io/trace-spec)** · contributor  
 Open attestation spec for agentic systems. I wrote the reproducibility claim (§3.1.4); 10 merged pull requests, including a TypeScript verifier.
