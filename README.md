@@ -8,13 +8,19 @@ Applied AI systems engineer in Haifa.
 I build tools that make life a little quieter and a little more predictable.  
 Agents draft; I answer for what goes out under my name.
 
-Open to applied AI and platform roles · [CV](https://alexchernysh.com/cv.pdf) · [alexchernysh.com](https://alexchernysh.com) · [LinkedIn](https://www.linkedin.com/in/alex-chernysh/)
+[CV](https://alexchernysh.com/cv.pdf) · [alexchernysh.com](https://alexchernysh.com) · [LinkedIn](https://www.linkedin.com/in/alex-chernysh/)
 
 ## Selected work
 
 **[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** · maintainer
 
 Open-source governance for AI agents: define rules, schedule work deterministically, and verify what happened from run receipts. [Live demo](https://demo.bernstein.run/ui/) · [Receipt verifier](https://mcp.bernstein.run) · [Add-ons](https://github.com/sipyourdrink-ltd/bernstein-addons)
+
+**[Roplu](https://www.roplu.com/)** · self-hosted infrastructure for AI agents
+
+Roplu tracks each run from provisioning to cleanup. In one Docker trial, it freed a worker slot while the test result stayed `UNKNOWN`. For an experimental recovery drill, Bernstein coordinated a Yople workflow. Roplu provisioned a VM for each stage, ran Qwen on its CPU and verified the VM’s removal.
+
+[Connect Claude Code](https://www.roplu.com/connect/) · [Compare support for 33 inventory targets](https://www.roplu.com/infrastructure/) · [Replay the three-cloud drill](https://demo.roplu.com/#cloud-drill) · [Code](https://github.com/sipyourdrink-ltd/roplu)
 
 **[Hireex](https://hireex.ai/)** · author
 
