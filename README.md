@@ -44,6 +44,7 @@ A 24/7, non-commercial literary radio and 1948-style TV station. Built from publ
 
 ## Other work
 
+- **[Awesome Misfit Machines](https://github.com/sipyourdrink-ltd/awesome-misfit-machines)** · A field guide to developer tools, AI workflows and internet radio.
 - **[Coactivity](https://github.com/chernistry/coactivity)**: Python statistics for activity time series. Finds signals to review, not proof of coordination.
 - **[regularcv](https://regularcv.com)**: Browser-based CV builder with 104 layouts and self-contained HTML export. [Code](https://github.com/sipyourdrink-ltd/regularcv)
 - **[Shafi](https://github.com/chernistry/shafi)**: Archived legal-document retrieval case study with evidence-backed answers and retrieval experiments.
