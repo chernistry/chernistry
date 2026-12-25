@@ -2,10 +2,10 @@ name: Profile links
 
 on:
   pull_request:
-    paths: [README.md, .github/workflows/profile-links.yml, .lychee.toml]
+    paths: [README.md, .github/workflows/profile-links.yml, lychee.toml]
   push:
     branches: [main]
-    paths: [README.md, .github/workflows/profile-links.yml, .lychee.toml]
+    paths: [README.md, .github/workflows/profile-links.yml, lychee.toml]
   workflow_dispatch:
 
 permissions:
