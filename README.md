@@ -45,10 +45,10 @@ A 24/7, non-commercial literary radio and 1948-style TV station. Built from publ
 ## Other work
 
 - **[Awesome Misfit Machines](https://github.com/sipyourdrink-ltd/awesome-misfit-machines)** · A field guide to developer tools, AI workflows and internet radio.
-- **[Coactivity](https://github.com/chernistry/coactivity)**: Find recurring patterns in event data, compare timelines and run offline forecasts. [Try the synthetic event workflow](https://github.com/chernistry/coactivity/blob/main/docs/event-walkthrough.md). Timing and similarity alone do not establish cause.
+- **[Coactivity](https://chernistry.github.io/coactivity/)**: Find recurring patterns in event data, compare timelines and run offline forecasts. [Code](https://github.com/chernistry/coactivity) · [Try the synthetic event workflow](https://github.com/chernistry/coactivity/blob/main/docs/event-walkthrough.md). Timing and similarity alone do not establish cause.
 - **[regularcv](https://regularcv.com)**: Browser-based CV builder with 104 layouts and self-contained HTML export. [Code](https://github.com/sipyourdrink-ltd/regularcv)
 
-**Small tools** — [segue](https://github.com/sipyourdrink-ltd/segue) · [tigra](https://github.com/chernistry/tigra) · [trilingual-retrieval-bench](https://github.com/chernistry/trilingual-retrieval-bench) · [GlyphShift](https://glyphshift.app)
+**Small tools** — [segue](https://sipyourdrink-ltd.github.io/segue/) ([Code](https://github.com/sipyourdrink-ltd/segue)) · [tigra](https://github.com/chernistry/tigra) · [trilingual-retrieval-bench](https://github.com/chernistry/trilingual-retrieval-bench) · [GlyphShift](https://glyphshift.app)
 
 ---
 
