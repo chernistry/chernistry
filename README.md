@@ -53,3 +53,7 @@ A 24/7, non-commercial literary radio and 1948-style TV station. Built from publ
 ---
 
 Studio: [Sip Your Drink](https://sipyourdrink.ltd)
+
+## Reuse
+
+Original workflow and configuration code is covered by [Apache-2.0](LICENSES/Apache-2.0.txt). Profile text and identity artwork are reserved; see the exact [scope](LICENSE). Linked projects keep their own licenses.
