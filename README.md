@@ -4,7 +4,7 @@
   <img alt="Alex Chernysh. alexchernysh.com." src="https://raw.githubusercontent.com/chernistry/chernistry/main/assets/brand/profile-header-light.svg">
 </picture>
 
-Applied AI systems engineer in Haifa.  
+Applied AI and platform engineer in Haifa.<br>
 I build tools that make life a little quieter and a little more predictable.  
 Agents draft; I answer for what goes out under my name.
 
@@ -18,9 +18,9 @@ Open-source governance for AI agents: define rules, schedule work deterministica
 
 **[Roplu](https://www.roplu.com/)** · self-hosted infrastructure for AI agents
 
-Roplu tracks each run from provisioning to cleanup. In one Docker trial, it freed a worker slot while the test result stayed `UNKNOWN`. For an experimental recovery drill, Bernstein coordinated a Yople workflow. Roplu provisioned a VM for each stage, ran Qwen on its CPU and verified the VM’s removal.
+Choose a Docker host, connect a trusted worker or provision a temporary VM for an approved task. Roplu records the job outcome and checks cleanup separately.
 
-[Connect Claude Code](https://www.roplu.com/connect/) · [Compare support for 33 inventory targets](https://www.roplu.com/infrastructure/) · [Replay the three-cloud drill](https://demo.roplu.com/#cloud-drill) · [Code](https://github.com/sipyourdrink-ltd/roplu)
+[Connect Claude Code](https://www.roplu.com/connect/) · [Infrastructure coverage](https://www.roplu.com/infrastructure/) · [Experimental recovery drill](https://demo.roplu.com/#cloud-drill) · [Code](https://github.com/sipyourdrink-ltd/roplu)
 
 **[Hireex](https://hireex.ai/)** · author
 
@@ -36,7 +36,7 @@ I wrote TRACE’s reproducibility claim (§3.1.4) and contributed to the TypeScr
 
 **[Andantino](https://getandantino.com)** · macOS Preview
 
-Search documents on your Mac, find a quote, and open the source. [Code](https://github.com/sipyourdrink-ltd/andantino-community) · [OCR preview release](https://github.com/sipyourdrink-ltd/andantino-community/releases/tag/v0.2.0-preview.6)
+Search documents on your Mac, find a quote, and open the source. [Code](https://github.com/sipyourdrink-ltd/andantino-community) · [0.2.1 Preview](https://github.com/sipyourdrink-ltd/andantino-community/releases/tag/v0.2.1). Apple Silicon and macOS 15+; the build is not notarized and a clean Mac launch is unverified.
 
 **[Patefona](https://patefona.com)** · author
 
@@ -45,11 +45,10 @@ A 24/7, non-commercial literary radio and 1948-style TV station. Built from publ
 ## Other work
 
 - **[Awesome Misfit Machines](https://github.com/sipyourdrink-ltd/awesome-misfit-machines)** · A field guide to developer tools, AI workflows and internet radio.
-- **[Coactivity](https://github.com/chernistry/coactivity)**: Python statistics for activity time series. Finds signals to review, not proof of coordination.
+- **[Coactivity](https://github.com/chernistry/coactivity)**: Find recurring patterns in event data, compare timelines and run offline forecasts. [Try the synthetic event workflow](https://github.com/chernistry/coactivity/blob/main/docs/event-walkthrough.md). Timing and similarity alone do not establish cause.
 - **[regularcv](https://regularcv.com)**: Browser-based CV builder with 104 layouts and self-contained HTML export. [Code](https://github.com/sipyourdrink-ltd/regularcv)
-- **[Shafi](https://github.com/chernistry/shafi)**: Archived legal-document retrieval case study with evidence-backed answers and retrieval experiments.
 
-**Small tools** — [segue](https://github.com/sipyourdrink-ltd/segue) · [tigra](https://github.com/chernistry/tigra) · [brand-impersonation-detector](https://github.com/chernistry/brand-impersonation-detector) · [trilingual-retrieval-bench](https://github.com/chernistry/trilingual-retrieval-bench) · [GlyphShift](https://glyphshift.app)
+**Small tools** — [segue](https://github.com/sipyourdrink-ltd/segue) · [tigra](https://github.com/chernistry/tigra) · [trilingual-retrieval-bench](https://github.com/chernistry/trilingual-retrieval-bench) · [GlyphShift](https://glyphshift.app)
 
 ---
 
